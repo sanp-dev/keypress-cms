@@ -17,7 +17,7 @@ export interface UserConfig {
 // ─── Constants ─────────────────────────────────────────────────────────────
 const COOKIE_NAME  = 'qd_session';
 const SESSION_TTL  = 60 * 60 * 12;   // 12 hours (seconds)
-const MAX_ATTEMPTS = 5;
+const MAX_ATTEMPTS = 2;
 const LOCKOUT_TTL  = 60 * 15;        // 15 minutes (seconds)
 
 // ─── Password Verify (Web Crypto — Cloudflare Workers native) ──────────────
