@@ -16,12 +16,12 @@
     "hash-password": "node scripts/hash-password.mjs"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.1.7",
+    "@astrojs/cloudflare": "^14.4.10",
     "@astrojs/tailwind": "^6.0.2",
-    "@tailwindcss/vite": "^4.3.1",
-    "astro": "^7.1.6",
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.4.14",
     "tailwindcss": "^3.4.19",
-    "wrangler": "^4.119.0"
+    "wrangler": "^4.171.1"
   },
   "author": "Sandhata Prajapati"
 }
